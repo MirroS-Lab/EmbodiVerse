@@ -14,7 +14,7 @@
 <p align="center">
   <img src="assets/teaser.jpg" alt="EmbodiVerse Teaser" width="100%"/>
   <br>
-  <em><b>EmbodiVerse</b> spans a broad spectrum of open-world embodiments and practical physical tasks.</em>
+  <b>EmbodiVerse</b> spans a broad spectrum of open-world embodiments and practical physical tasks.</em> 
 </p>
 
 </div>
@@ -103,7 +103,7 @@ If you use **EmbodiVerse** in your research or benchmark comparisons, please cit
 
 
 
-## 🙏 Acknowledgements
+## 📖 Acknowledgements
 
 EmbodiVerse builds upon high-fidelity simulation engines:
 - **NVIDIA Isaac Sim 5.1** for physically based RTX rendering and USD scene composition;
