@@ -21,8 +21,8 @@
       "name": "Allen Institute for AI",
       "file": "ai2-lockup.svg",
       "url": "https://allenai.org/",
-      "notes": "Official Ai2 logo-and-wordmark vector from the university site SVG sprite (#ai2-logo-svg), rendered in black.",
-      "display_sha256": "2ba164a9ddb1f9040e184ef30cc8088fafd033c9195f210d4a617598fe73ad8c"
+      "notes": "Official Ai2 vector lockup with the pink symbol (#F0529C) used on the project site and the black wordmark.",
+      "display_sha256": "b582d5032e8dca8db79efdbede3da5db08147243daf12a54ea1bc87ee5882e15"
     },
     {
       "name": "UC Berkeley",
@@ -125,11 +125,13 @@
       "display_sha256": "cded8e4e6ccc810a3e6e2a5ee37ec003f363f54bbcdf6c41ea0a3e99602c06ec"
     },
     {
-      "name": "Technical University of Darmstadt",
-      "file": "tud-lockup.svg",
-      "url": "https://www.tu-darmstadt.de/media/resources/images_1/tu_logo_web_h120.svg",
-      "notes": "Official transparent TU Darmstadt emblem and wordmark.",
-      "display_sha256": "6f37044933d3c4d3ee8837a48b504e03a1ccae2bca765c9de58eb3e50340e0f3"
+      "name": "Eastern Institute of Technology, Ningbo",
+      "file": "eit-lockup.png",
+      "source_page": "https://www.eitech.edu.cn/xxbs/list.htm",
+      "url": "https://www.eitech.edu.cn/_upload/article/images/7e/7f/85dcfff948d78cfbfcce560e08f5/08ffe46c-f9ad-4ba5-9fc3-6ceb5c7ca741.png",
+      "source_sha256": "5e1cc758743df0520cd461608d9c42a65cb351fd907e181d17e50c8de69cc66a",
+      "display_sha256": "5e1cc758743df0520cd461608d9c42a65cb351fd907e181d17e50c8de69cc66a",
+      "notes": "Official transparent horizontal bilingual logo. The composite crops the transparent margins and renders the Chinese and English wordmarks in black with an SVG filter."
     },
     {
       "name": "University of Pennsylvania",
@@ -139,6 +141,13 @@
       "source_sha256": "5e308eb85b79061a9ab8a8aff977f6aa80131eb6ab95a01469444aea0f9cd9d6",
       "display_sha256": "1032a7c271202478847f7cbaeb52f45b20bda9a4b87320fe8bcf5554facbc2fb",
       "notes": "Official wordmark; white header lettering recolored to institution brand color for a light background."
+    },
+    {
+      "name": "Technical University of Darmstadt",
+      "file": "tud-lockup.svg",
+      "url": "https://www.tu-darmstadt.de/media/resources/images_1/tu_logo_web_h120.svg",
+      "notes": "Official transparent TU Darmstadt emblem and wordmark.",
+      "display_sha256": "6f37044933d3c4d3ee8837a48b504e03a1ccae2bca765c9de58eb3e50340e0f3"
     },
     {
       "name": "Tsinghua University",
@@ -201,15 +210,16 @@
       ],
       [
         "unc",
-        "tud",
+        "eit",
         "upenn",
+        "tud",
         "tsinghua",
         "pku",
         "stanford",
         "cmu"
       ]
     ],
-    "notes": "Three centered rows (8, 7, 7) following the supplied affiliation order, with Eastern Institute of Technology, Ningbo (EIT) omitted. Existing logo artwork and relative optical sizing are preserved, with a uniform 90% scale to accommodate eight columns. The existing Duke wordmark is retained for Duke-NUS Medical School.",
+    "notes": "Three centered rows (8, 7, 8). Existing logo artwork and relative optical sizing are preserved, with a uniform 90% scale to accommodate eight columns. The existing Duke wordmark represents Duke-NUS Medical School.",
     "affiliation_names": [
       "MirroS",
       "NVIDIA",
@@ -227,8 +237,9 @@
       "New York University",
       "Zhejiang University",
       "University of North Carolina at Chapel Hill",
-      "Technical University of Darmstadt",
+      "Eastern Institute of Technology, Ningbo",
       "University of Pennsylvania",
+      "Technical University of Darmstadt",
       "Tsinghua University",
       "Peking University",
       "Stanford University",
@@ -395,14 +406,14 @@
           189.0
         ]
       },
-      "tud": {
-        "height": 45.45,
-        "width": 119.9002,
+      "eit": {
+        "height": 24.9145,
+        "width": 172.0,
         "viewBox": [
-          21.13001251220703,
-          20.67192840576172,
-          205.76998901367188,
-          78.00020599365234
+          26,
+          32,
+          1146,
+          166
         ]
       },
       "upenn": {
@@ -413,6 +424,16 @@
           0.0,
           562.5,
           184.4
+        ]
+      },
+      "tud": {
+        "height": 45.45,
+        "width": 119.9002,
+        "viewBox": [
+          21.13001251220703,
+          20.67192840576172,
+          205.76998901367188,
+          78.00020599365234
         ]
       },
       "tsinghua": {
