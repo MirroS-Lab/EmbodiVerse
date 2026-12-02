@@ -1,0 +1,462 @@
+{
+  "sources": [
+    {
+      "name": "MirroS",
+      "file": "mirros-lockup.svg",
+      "source_page": "https://mirros.ai/",
+      "notes": "Reuse the existing MirroS symbol and wordmark.",
+      "display_sha256": "870076bba1225ff31c8bcd8d9a10f8e95b886f19e89283391e47d8c4ece9fc96",
+      "original_repository_file": "site/media/logos/mirros-logo.svg"
+    },
+    {
+      "name": "NVIDIA",
+      "file": "nvidia-lockup.svg",
+      "source_page": "https://www.nvidia.com/en-us/about-nvidia/legal-info/logo-brand-usage/",
+      "notes": "Official horizontal NVIDIA logo and wordmark; transparent margins trimmed.",
+      "url": "https://www.nvidia.com/content/nvidiaGDC/us/en_US/about-nvidia/legal-info/logo-brand-usage/_jcr_content/root/responsivegrid/nv_container_392921705/nv_container_412055486/nv_image.coreimg.svg/1776076920317/nvidia-logo-horz.svg",
+      "source_sha256": "4325ea0c4078941bce84b2b1c6f045c3daf36de44cfc4c89ac5c49186f4874e8",
+      "display_sha256": "fc994408085975cdfed8af51f39937578e2cbbf0e3abddbdfebc6aff5c14d247"
+    },
+    {
+      "name": "Allen Institute for AI",
+      "file": "ai2-lockup.svg",
+      "url": "https://allenai.org/",
+      "notes": "Official Ai2 logo-and-wordmark vector from the university site SVG sprite (#ai2-logo-svg), rendered in black.",
+      "display_sha256": "2ba164a9ddb1f9040e184ef30cc8088fafd033c9195f210d4a617598fe73ad8c"
+    },
+    {
+      "name": "UC Berkeley",
+      "file": "uc-berkeley-lockup.svg",
+      "url": "https://open.berkeley.edu/profiles/openberkeley/themes/openberkeley_theme_brand/assets/images/logo-berkeley-gold.svg",
+      "notes": "Official Open Berkeley vector wordmark; rendered in Berkeley Blue (#003262).",
+      "display_sha256": "1d2aacb94ccdf2024914c061947f1e3ab4bc8181203e96171a6b98b7770cf70e"
+    },
+    {
+      "name": "MIT",
+      "file": "mit-lockup.svg",
+      "url": "https://brand.mit.edu/sites/default/files/2023-08/MIT-lockup-3line-red.png",
+      "notes": "Official MIT three-line lockup, 1028 x 824 source; artwork bounds cropped and background removed by SVG filter.",
+      "display_sha256": "28bd1bc77ca6bdda6ddd7cde34729481b2a8087a1b965b285a156a4a4283ae8e"
+    },
+    {
+      "name": "EPFL",
+      "file": "epfl-lockup.svg",
+      "url": "https://www.epfl.ch/wp-content/themes/wp-theme-2018/assets/svg/epfl-logo.svg",
+      "notes": "EPFL wordmark; the institution name is the logo itself.",
+      "source_sha256": "7c6fbcbb18452b73f5a32b17f8abfd8cbbe8ec65912c66f109119dc989c51c3e",
+      "display_sha256": "8a2f5de6ba208c6381361501d95f61ab11d5046f2a8545bd21b9cfa2c6ef880d"
+    },
+    {
+      "name": "ETH Zurich",
+      "file": "eth-lockup.svg",
+      "url": "https://ethz.ch/en.html",
+      "notes": "Official inline ETH Zurich vector logo.",
+      "display_sha256": "f180bcd39c842021c6704664755593a45793aea00f6f305c6e5eef6a0147345c"
+    },
+    {
+      "name": "KTH Royal Institute of Technology",
+      "file": "kth-lockup.svg",
+      "url": "https://intra.kth.se/polopoly_fs/1.1280687.1701338002!/RGB.zip",
+      "notes": "Official blue KTH vector with English institution name typeset alongside as vector outlines; composed horizontal arrangement.",
+      "display_sha256": "1f99a3e7630fee016fe52bc0381b6212c14c778d51f455ec23950e2005e42cb2"
+    },
+    {
+      "name": "Nanyang Technological University (NTU)",
+      "file": "ntu-lockup.svg",
+      "url": "https://www.ntu.edu.sg/ResourcePackages/NTU/assets/images/NTU_Logo.png",
+      "notes": "Official transparent logo, 3006 x 1079 source; unused transparent margins trimmed.",
+      "display_sha256": "a560067ed0d9d3d1a173959e6325467a340279e95ebb1301a2df6729674a42fa"
+    },
+    {
+      "name": "University of Washington",
+      "file": "uw-lockup.svg",
+      "url": "https://uw.edu/static/hometemp/wp-content/themes/uw_home_theme/assets/svg/logo-lockup.svg",
+      "source_page": "https://www.washington.edu/",
+      "source_sha256": "cb5873daabb64e0c4a3d808feb94d422fb65cc3cae2a4a142f199a5ee6e522d4",
+      "display_sha256": "fc5628cc368fa990cace56d6dabfc0e0a81ed6ea89b28fa5bb27177d3d03efe1",
+      "notes": "Official wordmark; white header lettering recolored to institution brand color for a light background."
+    },
+    {
+      "name": "Technical University of Munich",
+      "file": "tum-lockup.svg",
+      "url": "https://embodiverse.github.io/media/images/contributors/tum-mark-5364ea78b00b.svg",
+      "source_page": "https://www.tum.de/en/",
+      "source_sha256": "5364ea78b00bb424509c4cad9c728a75a98d19b6360b6f6b33581deb79a701ad",
+      "display_sha256": "6dec88b3b843ec7dbd63e11cfa4a8713438fd843e596806771044d8feb978336",
+      "notes": "Website institution mark with full institution name alongside as vector outlines, matching the existing KTH lockup convention."
+    },
+    {
+      "name": "Duke University",
+      "file": "duke-lockup.svg",
+      "url": "https://www.duke.edu/wp-content/plugins/duke-blocks/assets/images/duke-wordmark-white.svg",
+      "source_page": "https://www.duke.edu/",
+      "source_sha256": "b05e6c4549c7ed3ede729387877965e03497570e9848a50a873de25b302f4d2c",
+      "display_sha256": "22beaf5943d9bee356de8c81df8edf85bb98f117343d632d074220da8da42f31",
+      "notes": "Official wordmark; white header lettering recolored to institution brand color for a light background."
+    },
+    {
+      "name": "Princeton University",
+      "file": "princeton-lockup.svg",
+      "url": "https://embodiverse.github.io/media/images/contributors/princeton-shield-4d1c53a074eb.svg",
+      "source_page": "https://www.princeton.edu/",
+      "source_sha256": "4d1c53a074eb93733f60a834d8c67c80e1bb4a519437917bbe4154f59420261b",
+      "display_sha256": "07530ea2db8b3557ce2183fd8cee66f847544f4aba5b351483966d6fceea815f",
+      "notes": "Website institution mark with full institution name alongside as vector outlines, matching the existing KTH lockup convention."
+    },
+    {
+      "name": "New York University",
+      "file": "nyu-lockup.svg",
+      "url": "https://www.nyu.edu/",
+      "notes": "Official inline NYU wordmark from main navigation, rendered in NYU violet.",
+      "display_sha256": "3e7dff4a7650f333f71905864724cab7d12d832426d3e7e4d411562c4992739c"
+    },
+    {
+      "name": "Zhejiang University",
+      "file": "zju-lockup.svg",
+      "url": "https://www.zju.edu.cn/_upload/tpl/0b/85/2949/template2949/data/logo.png",
+      "notes": "Official horizontal emblem and wordmark from university website; transparent white source rendered in official truth-seeking blue (#003f88).",
+      "display_sha256": "8233207f9cac313733224d93444471dafee23646fe84c82451e2bd3c1843555c"
+    },
+    {
+      "name": "UNC Chapel Hill",
+      "file": "unc-lockup.svg",
+      "url": "https://identity.unc.edu/wp-content/uploads/sites/885/2025/11/University_Signature_3-scaled.png",
+      "notes": "Official university horizontal signature, 2560 x 882 source; first full-color variant selected, with background removed by SVG filter.",
+      "display_sha256": "cded8e4e6ccc810a3e6e2a5ee37ec003f363f54bbcdf6c41ea0a3e99602c06ec"
+    },
+    {
+      "name": "Technical University of Darmstadt",
+      "file": "tud-lockup.svg",
+      "url": "https://www.tu-darmstadt.de/media/resources/images_1/tu_logo_web_h120.svg",
+      "notes": "Official transparent TU Darmstadt emblem and wordmark.",
+      "display_sha256": "6f37044933d3c4d3ee8837a48b504e03a1ccae2bca765c9de58eb3e50340e0f3"
+    },
+    {
+      "name": "University of Pennsylvania",
+      "file": "upenn-lockup.svg",
+      "url": "https://www.upenn.edu/themes/custom/penn_starter/assets/img/UPenn-logo.svg",
+      "source_page": "https://www.upenn.edu/",
+      "source_sha256": "5e308eb85b79061a9ab8a8aff977f6aa80131eb6ab95a01469444aea0f9cd9d6",
+      "display_sha256": "1032a7c271202478847f7cbaeb52f45b20bda9a4b87320fe8bcf5554facbc2fb",
+      "notes": "Official wordmark; white header lettering recolored to institution brand color for a light background."
+    },
+    {
+      "name": "Tsinghua University",
+      "file": "tsinghua-lockup.svg",
+      "url": "https://vi.tsinghua.edu.cn/gk/xxbz/bzzh1.htm",
+      "notes": "Official vector emblem and 1400 x 600 official Chinese/English wordmark artwork, arranged horizontally.",
+      "display_sha256": "8a629068dde95d0ba206bd630a9db9fed2b2010b5d15d479a453e3292fba604e"
+    },
+    {
+      "name": "Peking University",
+      "file": "pku-lockup.svg",
+      "url": "https://vim.pku.edu.cn/docs/20240527144451726806.zip",
+      "notes": "Official horizontal transparent PNG from PKU visual identity downloads (394 x 111); original pixels embedded without upscaling.",
+      "display_sha256": "bbeac2cde42de6239818062342dc18aea55d88e5dcddeef92096172957cc040b"
+    },
+    {
+      "name": "Stanford University",
+      "file": "stanford-lockup.svg",
+      "url": "https://embodiverse.github.io/media/images/contributors/stanford-mark-fdc2bcde7d43.svg",
+      "source_page": "https://www.stanford.edu/",
+      "source_sha256": "fdc2bcde7d43f240182e840d696ed45e41514311507d8d3bdddf5c75f8525ad3",
+      "display_sha256": "badcf8988fa31483525fa9959f466a5bb683195b54d79f91c65a59dbe4bf5869",
+      "notes": "Website institution mark with full institution name alongside as vector outlines, matching the existing KTH lockup convention."
+    },
+    {
+      "name": "Carnegie Mellon University",
+      "file": "cmu-lockup.svg",
+      "url": "https://www.cmu.edu/",
+      "source_page": "https://brand.cmu.edu/resources/downloads",
+      "notes": "Official stacked Carnegie Mellon University wordmark from the university homepage footer inline SVG, rendered in black. Original vector paths and proportions preserved.",
+      "display_sha256": "5bd4a1d86267045d0b10f307f2e0ce1e7eb52a7970feac54728199bb9eae4553"
+    }
+  ],
+  "layout": {
+    "svg": "affiliations.svg",
+    "readme_image": "affiliations.png",
+    "pixel_size": [
+      4800,
+      792
+    ],
+    "rows": [
+      [
+        "mirros",
+        "nvidia",
+        "ai2",
+        "uc-berkeley",
+        "mit",
+        "epfl",
+        "eth",
+        "kth"
+      ],
+      [
+        "ntu",
+        "uw",
+        "tum",
+        "duke",
+        "princeton",
+        "nyu",
+        "zju"
+      ],
+      [
+        "unc",
+        "tud",
+        "upenn",
+        "tsinghua",
+        "pku",
+        "stanford",
+        "cmu"
+      ]
+    ],
+    "notes": "Three centered rows (8, 7, 7) following the supplied affiliation order, with Eastern Institute of Technology, Ningbo (EIT) omitted. Existing logo artwork and relative optical sizing are preserved, with a uniform 90% scale to accommodate eight columns. The existing Duke wordmark is retained for Duke-NUS Medical School.",
+    "affiliation_names": [
+      "MirroS",
+      "NVIDIA",
+      "Allen Institute for AI",
+      "University of California, Berkeley",
+      "Massachusetts Institute of Technology",
+      "EPFL",
+      "ETH Zurich",
+      "KTH Royal Institute of Technology",
+      "Nanyang Technological University, Singapore",
+      "University of Washington",
+      "Technical University of Munich",
+      "Duke-NUS Medical School",
+      "Princeton University",
+      "New York University",
+      "Zhejiang University",
+      "University of North Carolina at Chapel Hill",
+      "Technical University of Darmstadt",
+      "University of Pennsylvania",
+      "Tsinghua University",
+      "Peking University",
+      "Stanford University",
+      "Carnegie Mellon University"
+    ],
+    "optical_sizes": {
+      "mirros": {
+        "height": 43.2,
+        "width": 119.7003,
+        "viewBox": [
+          -7.972720050020143e-05,
+          -3.5762786865234375e-07,
+          99.73294830322266,
+          35.9937744140625
+        ]
+      },
+      "nvidia": {
+        "height": 31.95,
+        "width": 168.2497,
+        "viewBox": [
+          215.39071655273438,
+          523.541015625,
+          2069.117431640625,
+          392.91790771484375
+        ]
+      },
+      "ai2": {
+        "height": 36.9,
+        "width": 116.3918,
+        "viewBox": [
+          0.0,
+          0.0,
+          664.6,
+          210.7
+        ]
+      },
+      "uc-berkeley": {
+        "height": 31.5,
+        "width": 168.75,
+        "viewBox": [
+          0.0,
+          0.0,
+          225.0,
+          42.0
+        ]
+      },
+      "mit": {
+        "height": 36.45,
+        "width": 157.2843,
+        "viewBox": [
+          212.0,
+          335.0,
+          630.0,
+          146.0
+        ]
+      },
+      "epfl": {
+        "height": 34.2,
+        "width": 117.6692,
+        "viewBox": [
+          0.0,
+          -0.00786170270293951,
+          182.3800048828125,
+          53.00786209106445
+        ]
+      },
+      "eth": {
+        "height": 28.35,
+        "width": 170.0994,
+        "viewBox": [
+          0.0,
+          0.0,
+          119.99968719482422,
+          20.00002098083496
+        ]
+      },
+      "kth": {
+        "height": 44.55,
+        "width": 134.122,
+        "viewBox": [
+          1.6394423246383667,
+          0.23904383182525635,
+          359.8249206542969,
+          119.51959228515625
+        ]
+      },
+      "ntu": {
+        "height": 44.1,
+        "width": 122.8587,
+        "viewBox": [
+          0.0,
+          0.0,
+          3006.0,
+          1079.0
+        ]
+      },
+      "uw": {
+        "height": 31.95,
+        "width": 172.0913,
+        "viewBox": [
+          0.0,
+          0.0,
+          430.405029296875,
+          79.90779876708984
+        ]
+      },
+      "tum": {
+        "height": 31.95,
+        "width": 164.6464,
+        "viewBox": [
+          0.0,
+          0.0,
+          412.2603824013158,
+          80.0
+        ]
+      },
+      "duke": {
+        "height": 39.6,
+        "width": 117.6353,
+        "viewBox": [
+          0.0,
+          0.0,
+          101.0,
+          34.0
+        ]
+      },
+      "princeton": {
+        "height": 42.3,
+        "width": 133.1101,
+        "viewBox": [
+          5.925921440124512,
+          11.851852416992188,
+          188.61654663085938,
+          59.93896484375
+        ]
+      },
+      "nyu": {
+        "height": 36.9,
+        "width": 104.55,
+        "viewBox": [
+          0.0,
+          0.0,
+          68.0,
+          24.0
+        ]
+      },
+      "zju": {
+        "height": 40.5,
+        "width": 152.0816,
+        "viewBox": [
+          0.0,
+          0.0,
+          368.0,
+          98.0
+        ]
+      },
+      "unc": {
+        "height": 41.85,
+        "width": 134.1857,
+        "viewBox": [
+          108.0,
+          115.0,
+          606.0,
+          189.0
+        ]
+      },
+      "tud": {
+        "height": 45.45,
+        "width": 119.9002,
+        "viewBox": [
+          21.13001251220703,
+          20.67192840576172,
+          205.76998901367188,
+          78.00020599365234
+        ]
+      },
+      "upenn": {
+        "height": 42.75,
+        "width": 130.406,
+        "viewBox": [
+          0.0,
+          0.0,
+          562.5,
+          184.4
+        ]
+      },
+      "tsinghua": {
+        "height": 42.3,
+        "width": 134.0306,
+        "viewBox": [
+          0.0,
+          0.0,
+          316.8571428571429,
+          100.0
+        ]
+      },
+      "pku": {
+        "height": 40.95,
+        "width": 145.3541,
+        "viewBox": [
+          0.0,
+          0.0,
+          394.0,
+          111.0
+        ]
+      },
+      "stanford": {
+        "height": 45.0,
+        "width": 106.0589,
+        "viewBox": [
+          0.0,
+          0.0,
+          188.54904637910195,
+          80.0
+        ]
+      },
+      "cmu": {
+        "height": 49.5,
+        "width": 77.6763,
+        "viewBox": [
+          0.0,
+          0.0,
+          71.98,
+          45.87
+        ]
+      }
+    },
+    "columns": 8,
+    "column_width": 191.0
+  }
+}

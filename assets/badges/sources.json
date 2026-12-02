@@ -1,0 +1,28 @@
+{
+  "sources": [
+    {
+      "file": "webpage.svg",
+      "url": "https://img.shields.io/badge/Webpage-Project-2d7a78?style=flat"
+    },
+    {
+      "file": "documentation.svg",
+      "url": "https://img.shields.io/badge/Docs-Wiki-5865f2?style=flat&logo=readthedocs&logoColor=white"
+    },
+    {
+      "file": "leaderboard.svg",
+      "url": "https://img.shields.io/badge/%F0%9F%8F%86_Leaderboard-Live-d97706?style=flat"
+    },
+    {
+      "file": "hugging-face-tasks.svg",
+      "url": "https://img.shields.io/badge/Hugging%20Face-Tasks-f97316?style=flat&logo=huggingface&logoColor=white"
+    },
+    {
+      "file": "quick-start.svg",
+      "url": "https://img.shields.io/badge/Quick%20Start-Run-0284c7?style=flat"
+    },
+    {
+      "file": "community.svg",
+      "url": "https://img.shields.io/badge/Community-Join-07c160?style=flat&logo=wechat&logoColor=white"
+    }
+  ]
+}

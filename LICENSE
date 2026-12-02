@@ -1,0 +1,11 @@
+MirroS EmbodiVerse Client SDK & Examples License Notice
+Copyright (c) 2026 MirroS (https://mirros.ai). All rights reserved.
+
+1. Client SDK, Examples, and Documentation
+The public client SDK (`embodiverse_client/`), example policies (`examples/`), documentation (`docs/`), and quickstart skills (`skills/`) in this repository are provided for academic research, benchmarking, and model evaluation with MirroS EmbodiVerse.
+
+2. Simulation Packages & 3D Assets
+Simulation task runtime packages, USD scenes, robot models, and verifier logic are governed separately by their per-package provenance manifests and the terms in `docs/distribution.md`. No rights to extract, reverse-engineer, redistribute, or commercially repurpose 3D assets or task packages are granted by this repository license.
+
+3. Third-Party Components
+Third-party libraries, robot descriptions, and upstream assets remain subject to their respective original licenses.

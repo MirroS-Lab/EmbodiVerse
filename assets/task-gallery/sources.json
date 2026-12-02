@@ -1,0 +1,72 @@
+{
+  "output": "task-carousel.webp",
+  "layout": {
+    "type": "auto-sliding-carousel",
+    "visible_tiles": 3,
+    "tile_width": 352,
+    "tile_height": 198,
+    "gap": 16,
+    "padding": 4,
+    "width": 1136,
+    "height": 206,
+    "fps": 10,
+    "frames": 325,
+    "hold_frames": 20,
+    "slide_frames": 5,
+    "quality": 50
+  },
+  "clips": [
+    {
+      "name": "Stool Assembly",
+      "source_file": "01 - E1101-T1000 - Stool Assembly.mp4"
+    },
+    {
+      "name": "Assisted Feeding",
+      "source_file": "02 - Teaser-S14 - Assisted Feeding.mp4"
+    },
+    {
+      "name": "Dishwasher Loading",
+      "source_file": "03 - E1301-T2000 - Dishwasher Loading.mp4"
+    },
+    {
+      "name": "Can Disposal",
+      "source_file": "04 - E1501-T1000 - Can Disposal.mp4"
+    },
+    {
+      "name": "Vehicle Assembly",
+      "source_file": "05 - E2105-T3000 - Vehicle Assembly.mp4"
+    },
+    {
+      "name": "Container Unloading",
+      "source_file": "06 - E2204-T1001 - Container Unloading.mp4"
+    },
+    {
+      "name": "Log Loading",
+      "source_file": "07 - E3101-T1000 - Log Loading.mp4"
+    },
+    {
+      "name": "Needle Handover",
+      "source_file": "08 - E4101-T6000 - Needle Handover.mp4"
+    },
+    {
+      "name": "Spill Cleanup",
+      "source_file": "09 - E4301-T1000 - Spill Cleanup.mp4"
+    },
+    {
+      "name": "Module Replacement",
+      "source_file": "10 - E5103-T1000 - Module Replacement.mp4"
+    },
+    {
+      "name": "Litter Collection",
+      "source_file": "11 - E5501-T1000 - Litter Collection.mp4"
+    },
+    {
+      "name": "Valve Turning",
+      "source_file": "12 - E5201-T6001 - Valve Turning.mp4"
+    },
+    {
+      "name": "Bucket Delivery",
+      "source_file": "13 - E5301-T5000 - Bucket Delivery.mp4"
+    }
+  ]
+}
