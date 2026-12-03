@@ -3,6 +3,7 @@
 <img src="assets/logos/embodiverse-banner.png" alt="EmbodiVerse" width="100%"/>
 
 <p align="center">
+  <a href='https://arxiv.org/abs/2612.04362'><img src='https://img.shields.io/badge/arXiv-2612.04362-b31b1b.svg'></a>
   <a href="https://embodiverse.github.io/"><img src="assets/badges/webpage.svg" alt="Webpage"/></a>
   <a href="https://embodiverse.github.io/docs.html"><img src="assets/badges/documentation.svg" alt="Documentation"/></a>
   <a href="https://embodiverse.github.io/leaderboard-100.html"><img src="assets/badges/leaderboard.svg" alt="Leaderboard"/></a>
@@ -22,8 +23,8 @@
 
 
 ## 🔥 News
-
-- **[2026/12]** — Open-sourced `embodiverse-client` and **EmbodiVerse-100** subset (**100 tasks across 100 embodiments** on Hugging Face), along with the interactive task gallery and documentation wiki.
+- **[2026/12]** — Release the EmbodiVerse [technical report](https://arxiv.org/abs/2612.04362) and [project page](https://embodiverse.github.io).
+- **[2026/12]** — Release evaluation tool `embodiverse-client` here and **EmbodiVerse-100** subset on [Hugging Face](https://huggingface.co/datasets/MirroS-Lab/EmbodiVerse).
 
 
 
@@ -72,7 +73,7 @@ Manually install by following steps:
 
 ## 💬 Official Evaluation & Community
 
-After testing your model or policy locally on **EmbodiVerse-100**, submit an application via the <a href="https://embodiverse.github.io/eval.html"><b>Official Evaluation Portal</b></a> or contact us through the channels below to schedule official evaluation for Leaderboard inclusion:
+After testing your model or policy locally on **EmbodiVerse-100**, submit an application via the <a href="https://embodiverse.github.io/eval.html"><b>Official Evaluation Portal</b></a> or contact us through the channels below ([Feishu](https://applink.feishu.cn/client/chat/chatter/add_by_link?link_token=59bn045c-58c4-4a3a-898a-7609e2dbc1eb), [Discord](https://discord.gg/Pf3vG6BSgm) or Wechat) to schedule official evaluation for Leaderboard inclusion:
 
 <p align="center">
   <img src="assets/logos/feishu-group-qr.png" alt="EmbodiVerse Official Evaluation Feishu Group" height="260"/>
@@ -96,7 +97,7 @@ If you use **EmbodiVerse** in your research or benchmark comparisons, please cit
 @article{mirros2026embodiverse,
   title   = {{EmbodiVerse}: Benchmarking General Physical Intelligence for Open-World Embodiments},
   author  = {EmbodiVerse Team},
-  journal = {arXiv preprint arXiv:2612.xxxxx},
+  journal = {arXiv preprint arXiv:2612.04362},
   year    = {2026}
 }
 ```
