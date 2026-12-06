@@ -7,7 +7,7 @@
 This repository distributes the open-source **`embodiverse-client` Python SDK**, runnable policy examples (`examples/`), documentation (`docs/`), and quickstart skills (`skills/`). Released simulation task packages (`embodiverse-core.tar.gz` and `tasks/<TaskID>.tar.gz`) distribute per-task execution logic and 3D simulation assets separately.
 
 - **Client SDK, Examples & Documentation**: Governed by [`LICENSE`](../LICENSE) in the repository root for academic research, benchmarking, and evaluation with EmbodiVerse.
-- **Task Packages, Simulation Runtime & 3D Assets**: Each released task shard includes its provenance manifest, third-party attributions (`THIRD_PARTY_NOTICES/`), NVIDIA Isaac Sim / Newton runtime terms, and asset usage boundaries. Accepting benchmark evaluation rules or running a local package does not grant rights to extract, reverse-engineer, redistribute, or re-host underlying 3D assets.
+- **Task Packages, Simulation Runtime & 3D Assets**: Governed by the public `DATA_LICENSE.txt` (EmbodiVerse Task Package Terms of Use) included in `embodiverse-core.tar.gz`, together with per-task third-party attributions (`THIRD_PARTY_NOTICES/`) and NVIDIA Isaac Sim / Newton runtime terms. Non-commercial academic research, education, benchmarking, and model evaluation are permitted; extracting, decrypting, reverse-engineering, redistributing, re-hosting, or commercial use of protected 3D assets or task packages without permission is prohibited.
 
 ---
 

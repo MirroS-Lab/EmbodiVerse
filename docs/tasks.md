@@ -8,23 +8,22 @@
 
 ---
 
-## 1. Released Task Shards — EmbodiVerse-100 (`100 Tasks` · `100 Embodiments`)
+## 1. Released Task Shards — EmbodiVerse-100 (`98 Active Tasks` · `98 Embodiments`)
 
 **EmbodiVerse-1K** spans **1,000 tasks across 143 open-world embodiments** (29 configuration groups) and **5 application domains** (*Engineering*, *Transport*, *Services*, *Agriculture*, and *Science*). **EmbodiVerse-100** open-sources **100 tasks across 100 embodiments** via Hugging Face ([`MirroS-Lab/EmbodiVerse`](https://huggingface.co/datasets/MirroS-Lab/EmbodiVerse)) using a **Shared Core + Per-Task Shard** layout (`embodiverse-core.tar.gz` + `tasks/<TaskID>.tar.gz`) for local interactive testing, policy integration, and self-evaluation. To schedule official Leaderboard evaluation, apply via the <a href="https://embodiverse.github.io/eval.html"><b>Official Evaluation Portal</b></a> or [Official Evaluation & Community](../README.md#-official-evaluation--community).
 
 - **Engineering (`T1xx`)**: `39` tasks across `39` embodiments
 - **Transport (`T2xx`)**: `28` tasks across `28` embodiments
-- **Services (`T3xx`)**: `26` tasks across `26` embodiments
+- **Services (`T3xx`)**: `24` tasks across `24` embodiments
 - **Agriculture (`T4xx`)**: `6` tasks across `6` embodiments
 - **Science (`T5xx`)**: `1` task across `1` embodiment
 
-Follow [Step 2: Download Tasks & Install Runtime](runtime-setup.md) and [Step 3: Launch Tasks & Record Video](running-tasks.md) (or the [README Quick Start](../README.md#-quick-start)) to download all 100 shards or individual shards, install the shared Isaac Sim + Newton + Blender runtime once, and switch between tasks with `ev_client.py start --task <TaskID>` or `console.py`.
+Follow [Step 2: Download Tasks & Install Runtime](runtime-setup.md) and [Step 3: Launch Tasks & Record Video](running-tasks.md) (or the [README Quick Start](../README.md#-quick-start)) to download all available shards or individual shards, install the shared Isaac Sim + Newton + Blender runtime once, and switch between tasks with `ev_client.py start --task <TaskID>` or `console.py`.
 
 | Task ID | Domain | Embodiment | Task | Shard Path |
 | :--- | :--- | :--- | :--- | :--- |
 | `E001-T201` | Transport | `E001` · Franka Panda | Scan Parcel Label | `tasks/E001-T201.tar.gz` |
 | `E002-T301` | Services | `E002` · Franka Panda Cobot Pump | Retrieve Shelf Product | `tasks/E002-T301.tar.gz` |
-| `E003-T302` | Services | `E003` · Marvin Sharpa | Sweep Glass Fragments | `tasks/E003-T302.tar.gz` |
 | `E004-T302` | Services | `E004` · UR5e Shadow Hand | Draw Vertical Line | `tasks/E004-T302.tar.gz` |
 | `E005-T302` | Services | `E005` · X Arm7 Aero Hand | Pour Water | `tasks/E005-T302.tar.gz` |
 | `E006-T301` | Services | `E006` · KUKA Iiwa7 LEAP Hand | Tighten Light Bulb | `tasks/E006-T301.tar.gz` |
@@ -93,7 +92,6 @@ Follow [Step 2: Download Tasks & Install Runtime](runtime-setup.md) and [Step 3:
 | `E089-T301` | Services | `E089` · Aescape Massage System | Massage Back | `tasks/E089-T301.tar.gz` |
 | `E090-T302` | Services | `E090` · Toyota HSRB | Deliver Medicine Carton | `tasks/E090-T302.tar.gz` |
 | `E091-T302` | Services | `E091` · ADA Wheelchair | Retrieve Flashlight From Drawer | `tasks/E091-T302.tar.gz` |
-| `E092-T302` | Services | `E092` · Wall E | Sort Litter | `tasks/E092-T302.tar.gz` |
 | `E093-T102` | Engineering | `E093` · Nordic Dino WB Electric | Clean Wing Leading Edge | `tasks/E093-T102.tar.gz` |
 | `E094-T301` | Services | `E094` · Saros Z70 Inspired | Clear Cup And Clean Spill | `tasks/E094-T301.tar.gz` |
 | `E096-T304` | Services | `E096` · Karcher CW3 | Wash Wheel Rims | `tasks/E096-T304.tar.gz` |

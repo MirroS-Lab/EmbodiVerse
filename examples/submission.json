@@ -5,6 +5,6 @@
   "code_revision": "replace-with-local-code-commit",
   "execution": "remote",
   "protocol_version": "ev-remote-v1",
-  "terms_version": "ev-evaluation-preview-v1",
+  "terms_version": "ev-evaluation-v1",
   "terms_accepted": false
 }

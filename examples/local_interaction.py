@@ -56,7 +56,7 @@ def main():
     after = env.act(
         action,
         steps=1,
-        reasoning="Internal connectivity check: retain current joint references for one step",
+        reasoning="Connectivity check: retain current joint references for one step",
     )
     for name, value in [
         ("description", description),

@@ -139,7 +139,7 @@ def test_local_client_from_connection_and_multi_task_routes(tmp_path, monkeypatc
     env.transport.request = fake_request
     env.tasks()
     env.start(
-        task_id="E4101-T1000",
+        task_id="E001-T201",
         terms_sha256="a" * 64,
         accept_data_license=True,
         accept_nvidia_eula=True,
@@ -148,7 +148,7 @@ def test_local_client_from_connection_and_multi_task_routes(tmp_path, monkeypatc
     env.image(camera="camera_1")
 
     assert calls[0] == ("/tasks", None, False)
-    assert calls[1][0] == "/start" and calls[1][1]["task_id"] == "E4101-T1000"
+    assert calls[1][0] == "/start" and calls[1][1]["task_id"] == "E001-T201"
     assert calls[2] == ("/image", None, True)
     assert calls[3] == ("/image?camera=camera_1", None, True)
 

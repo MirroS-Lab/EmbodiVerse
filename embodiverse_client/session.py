@@ -705,7 +705,7 @@ class UnifiedEpisodeSession:
 def start_client_eval(
     endpoint_url: str = "http://127.0.0.1:8879",
     *,
-    task_id: str = "E1101-T1000",
+    task_id: str = "E001-T201",
     policy_name: str = "local-researcher-policy",
     model_revision: str = "v1.0",
     code_revision: str = "local-dev",
@@ -748,7 +748,7 @@ def start_client_eval(
                 "execution": "remote",
                 "evaluation_scope": scope,
                 "protocol_version": "ev-remote-v1",
-                "terms_version": "ev-evaluation-preview-v1",
+                "terms_version": "ev-evaluation-v1",
                 "terms_accepted": True,
             },
         },

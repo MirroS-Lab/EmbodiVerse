@@ -1,10 +1,10 @@
 {
   "benchmark_release": "replace-with-official-release-id",
-  "policy_name": "official-codex-mcp",
+  "policy_name": "my-model-api-policy",
   "model_revision": "replace-with-immutable-model-or-provider-version",
   "code_revision": "official-profile-assigned-by-release",
   "execution": "model_api",
   "protocol_version": "ev-remote-v1",
-  "terms_version": "ev-evaluation-preview-v1",
+  "terms_version": "ev-evaluation-v1",
   "terms_accepted": false
 }
